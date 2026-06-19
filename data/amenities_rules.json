@@ -1,0 +1,247 @@
+{
+    "1": {
+        "amenities": [
+            "WiFi",
+            "Kitchen",
+            "Air conditioning",
+            "TV",
+            "Washing machine",
+            "Coffee maker"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Check-in after 3 PM"
+        ]
+    },
+    "2": {
+        "amenities": [
+            "WiFi",
+            "Kitchen",
+            "Heating",
+            "Free street parking",
+            "Smart TV",
+            "Iron"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Check-out by 10 AM"
+        ]
+    },
+    "3": {
+        "amenities": [
+            "WiFi",
+            "Shared kitchen",
+            "Air conditioning",
+            "Desk",
+            "Lock on bedroom door"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "Quiet hours after 10 PM",
+            "No visitors"
+        ]
+    },
+    "4": {
+        "amenities": [
+            "WiFi",
+            "Full kitchen",
+            "Air conditioning",
+            "TV",
+            "Balcony",
+            "Washing machine",
+            "Dishwasher"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Minimum 2-night stay"
+        ]
+    },
+    "5": {
+        "amenities": [
+            "WiFi",
+            "Shared kitchen",
+            "Air conditioning",
+            "Desk",
+            "Wardrobe",
+            "Heating"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "Quiet after 10 PM",
+            "No cooking strong-smelling food"
+        ]
+    },
+    "6": {
+        "amenities": [
+            "WiFi",
+            "Kitchen",
+            "Air conditioning",
+            "TV",
+            "Balcony",
+            "Washing machine"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Check-in after 2 PM"
+        ]
+    },
+    "7": {
+        "amenities": [
+            "WiFi",
+            "Full kitchen",
+            "Air conditioning",
+            "TV",
+            "Gym",
+            "Pool",
+            "Sauna",
+            "Concierge",
+            "City views"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Registered guests only",
+            "Minimum 3-night stay"
+        ]
+    },
+    "8": {
+        "amenities": [
+            "WiFi",
+            "Kitchen",
+            "Air conditioning",
+            "Rooftop access",
+            "BBQ grill",
+            "Outdoor furniture",
+            "Parking (paid)"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No loud music on rooftop",
+            "Check-out by 11 AM"
+        ]
+    },
+    "9": {
+        "amenities": [
+            "WiFi",
+            "Kitchenette",
+            "Air conditioning",
+            "High ceilings",
+            "Exposed brick",
+            "Smart TV"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Check-in after 3 PM"
+        ]
+    },
+    "10": {
+        "amenities": [
+            "WiFi",
+            "Kitchenette",
+            "Air conditioning",
+            "Desk",
+            "City views",
+            "Iron"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "Quiet hours after 10 PM",
+            "No cooking"
+        ]
+    },
+    "11": {
+        "amenities": [
+            "WiFi",
+            "Full kitchen",
+            "Air conditioning",
+            "TV",
+            "Bathtub",
+            "Work desk",
+            "Safe"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Check-in after 2 PM"
+        ]
+    },
+    "12": {
+        "amenities": [
+            "WiFi",
+            "Kitchen",
+            "Private garden",
+            "Air conditioning",
+            "Outdoor dining",
+            "Washing machine"
+        ],
+        "rules": [
+            "No smoking",
+            "Pets allowed (on request)",
+            "No parties",
+            "Check-out by 10 AM"
+        ]
+    },
+    "13": {
+        "amenities": [
+            "WiFi",
+            "Shared kitchen",
+            "Air conditioning",
+            "Lock on door",
+            "Fan"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "Quiet after 9 PM",
+            "No visitors"
+        ]
+    },
+    "14": {
+        "amenities": [
+            "WiFi",
+            "Kitchen",
+            "Air conditioning",
+            "Balcony",
+            "Smart TV",
+            "Coffee machine"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "No parties",
+            "Check-in after 3 PM"
+        ]
+    },
+    "15": {
+        "amenities": [
+            "WiFi",
+            "Shared kitchen",
+            "Air conditioning",
+            "Beach towels",
+            "Lock on door",
+            "Ceiling fan"
+        ],
+        "rules": [
+            "No smoking",
+            "No pets",
+            "Quiet after 10 PM",
+            "No sand in room"
+        ]
+    }
+}
